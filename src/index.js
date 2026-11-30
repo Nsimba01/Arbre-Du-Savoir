@@ -5,6 +5,8 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 import { initializeApp } from "firebase/app";
+import '@fontsource/comic-neue/400.css';
+import '@fontsource/comic-neue/700.css';
 
 import 'firebase/auth'; // Importez le module d'authentification Firebase
 
